@@ -1,242 +1,150 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Houssam Nadir — Génie informatique, Polytechnique Montréal" width="100%">
-</div>
+<a href="https://houssam-nadir.me"><picture><source media="(max-width: 600px)" srcset="assets/hero-m.svg"><img src="assets/hero.svg" alt="Houssam Nadir construit des produits complets : Tatami, Job Radar, Rempart, Carriv et Sanade." width="100%"></picture></a>
 
-<div align="center">
-
-<a href="https://houssam-nadir.me">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&pause=1400&color=FFB225&center=true&vCenter=true&width=780&height=46&lines=Le+mod%C3%A8le+extrait%2C+le+code+d%C3%A9cide.;The+model+extracts%2C+the+code+decides.;Un+invariant+non+test%C3%A9+n%27existe+pas.;An+untested+invariant+does+not+exist." alt="Le modèle extrait, le code décide.">
-</a>
-
-<br>
-
-<a href="https://houssam-nadir.me"><img src="https://img.shields.io/badge/PORTFOLIO-houssam--nadir.me-FFB225?style=for-the-badge&labelColor=191510" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/houssam-nadir-a1a292263/"><img src="https://img.shields.io/badge/LINKEDIN-Houssam_Nadir-FFB225?style=for-the-badge&logo=linkedin&logoColor=FFB225&labelColor=191510" alt="LinkedIn"></a> <a href="mailto:houssam.nadir@outlook.com"><img src="https://img.shields.io/badge/EMAIL-houssam.nadir@outlook.com-FFB225?style=for-the-badge&logo=maildotru&logoColor=FFB225&labelColor=191510" alt="Email"></a> <img src="https://img.shields.io/badge/MONTRÉAL-UTC−5-B1ADA9?style=for-the-badge&labelColor=191510" alt="Montréal">
-
-</div>
-
----
+<p align="center"><b><a href="https://houssam-nadir.me">Portfolio</a></b> &nbsp;·&nbsp; <b><a href="https://www.linkedin.com/in/houssam-nadir-a1a292263/">LinkedIn</a></b> &nbsp;·&nbsp; <b><a href="mailto:houssam.nadir@outlook.com">houssam.nadir@outlook.com</a></b></p>
 
 <details open>
-<summary><h3>&nbsp;🇫🇷&nbsp;&nbsp;Français</h3></summary>
+<summary><b>Français</b></summary>
 
 <br>
 
-Étudiant en **génie informatique à Polytechnique Montréal**, diplômé en déc. 2027.
-J'expédie des produits complets, seul : pipelines LLM à sorties structurées, scoring
-déterministe, comptabilité transactionnelle sans course, sécurité cloud.
+Étudiant en **génie informatique à Polytechnique Montréal**. Je conçois et construis des produits complets, du premier écran à la production.
 
-Trois principes, tenus dans les trois produits :
+### Projets
 
-| | |
-|:--|:--|
-| **Le modèle extrait, le code décide** | Un LLM reformule et classe. Chaque chiffre montré à l'utilisateur sort d'une fonction pure, reproductible. |
-| **Un invariant non testé n'existe pas** | Les règles produit descendent au niveau du test : elles échouent la CI au lieu de dormir dans un document. |
-| **La contrainte d'exécution est une contrainte de conception** | Le timeout d'une Lambda, le débit d'un fournisseur : des paramètres d'architecture, pas des accidents. |
+<a href="https://tatamicore.com"><picture><source media="(max-width: 600px)" srcset="assets/tatami-m.svg"><img src="assets/tatami.svg" alt="Tatami : Le club enseigne, Tatami s'occupe du reste : membres, présences, paiements et grades." width="100%"></picture></a>
 
-#### En production
+**Le club enseigne, Tatami s'occupe du reste : membres, présences, paiements et grades.**<br>
+En ligne · [tatamicore.com](https://tatamicore.com)<br>
+<sub>1 100+ tests · chaque club isolé deux fois, dans les requêtes et dans PostgreSQL</sub>
 
-Ces trois produits tournent réellement. Leur code est privé — les liens pointent vers les applications elles-mêmes.
+<br>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<picture><source media="(max-width: 600px)" srcset="assets/job-radar-m.svg"><img src="assets/job-radar.svg" alt="Job Radar : Voit une offre d'emploi quelques minutes après sa publication, la note et prépare la candidature." width="100%"></picture>
 
-**[Carriv](https://carriv.com)** &nbsp;`en prod`
+**Voit une offre d'emploi quelques minutes après sa publication, la note et prépare la candidature.**<br>
+Outil personnel<br>
+<sub>5 120 sites carrière validés · 1,14 M d'offres couvertes · 671 tests</sub>
 
-Adapte un CV à une offre sous une règle de zéro invention inscrite dans chaque prompt. Le score ATS est une fonction déterministe, pas une sortie de modèle.
+<br>
 
-`~30 s` par génération · `271` tests
-`SvelteKit 2` · `MongoDB` · `Stripe`
+<a href="https://github.com/Houssam2510/rempart"><picture><source media="(max-width: 600px)" srcset="assets/rempart-m.svg"><img src="assets/rempart.svg" alt="Rempart : Relie les failles du code, du cloud et de la CI pour montrer le chemin qu'un attaquant prendrait." width="100%"></picture></a>
 
-</td>
-<td width="33%" valign="top">
+**Relie les failles du code, du cloud et de la CI pour montrer le chemin qu'un attaquant prendrait.**<br>
+Open source · [Voir le code](https://github.com/Houssam2510/rempart)<br>
+<sub>319 règles dans 17 domaines · 245 tests · ses limites sont publiées</sub>
 
-**[StudyLumina](https://app.studylumina.com)** &nbsp;`en prod`
+<br>
 
-Mesure la préparation réelle à un examen, chapitre par chapitre. Chaque réponse est citée (document et page). Aucune note produite par un LLM.
+<a href="https://carriv.com"><picture><source media="(max-width: 600px)" srcset="assets/carriv-m.svg"><img src="assets/carriv.svg" alt="Carriv : Adapte un CV à une offre en 30 secondes, sans jamais rien inventer." width="100%"></picture></a>
 
-`62 500` lignes TS · `75` fichiers de tests
-`Next.js 15` · `pgvector` · `BullMQ`
+**Adapte un CV à une offre en 30 secondes, sans jamais rien inventer.**<br>
+En ligne · [carriv.com](https://carriv.com)<br>
+<sub>Score ATS déterministe · 10 modèles PDF · relié à Job Radar</sub>
 
-</td>
-<td width="33%" valign="top">
+<br>
 
-**[Sanade](https://sanade.app)** &nbsp;`en prod`
+<a href="https://sanade.app"><picture><source media="(max-width: 600px)" srcset="assets/sanade-m.svg"><img src="assets/sanade.svg" alt="Sanade : Compte les heures où tu peux vraiment agir, et en tire deux ou trois objectifs tenables." width="100%"></picture></a>
 
-Suivi d'habitudes qui arbitre au lieu d'enregistrer : deux ou trois objectifs tenables par jour, et la raison de chaque écart.
+**Compte les heures où tu peux vraiment agir, et en tire deux ou trois objectifs tenables.**<br>
+En ligne · [sanade.app](https://sanade.app)<br>
+<sub>1 020 tests · web et mobile, un seul cœur</sub>
 
-`115 700` lignes TS · `1 013` tests
-`Expo` · `tRPC` · `Turborepo`
+<br>
 
-</td>
-</tr>
-</table>
+### Autres projets
 
-#### Code public
+- **[Ratchet](https://github.com/Houssam2510/e2ee-messenger-protocol)** : le protocole de Signal, réimplémenté (X3DH et Double Ratchet). Même un serveur compromis ne lit rien.
+- **[CSPM-Lite](https://github.com/Houssam2510/cspm-lite)** : vérifie un compte AWS contre les règles CIS et bloque le déploiement en cas de faille critique.
+- **[triage](https://github.com/Houssam2510/triage)** : classe les vulnérabilités par risque réel, avec CISA KEV, EPSS et NVD.
+- **[reelkit](https://github.com/Houssam2510/reelkit)** : des films produit avec Remotion, montés à partir du script enregistré.
+- **[htmlToMp4](https://github.com/Houssam2510/htmlToMp4)** : convertit une animation HTML en vidéo verticale.
+- **StudyLumina** : dit à un étudiant s'il est prêt pour son examen, chapitre par chapitre. Pas déployé pour le moment.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Ma façon de travailler
 
-**[triage](https://github.com/Houssam2510/triage)** &nbsp;`Python` `MIT`
+**L'IA là où elle aide, le code là où il faut être sûr.** Un LLM lit et reformule très bien. Un score, un crédit ou un solde sort d'une fonction testée.
 
-Priorisation de vulnérabilités par le risque réel : corrèle les résultats Trivy avec CISA KEV, FIRST EPSS et NVD pour trier ce qu'il faut corriger d'abord.
+**Un invariant non testé n'existe pas.** Une règle produit qui ne fait pas échouer la CI n'est qu'un vœu.
 
-</td>
-<td width="50%" valign="top">
+**On publie aussi les mauvais chiffres.** Un outil dont on connaît les limites vaut mieux qu'un outil dont on vante les scores.
 
-**[e2ee-messenger-protocol](https://github.com/Houssam2510/e2ee-messenger-protocol)** &nbsp;`TypeScript` `MIT`
+### Outils
 
-Protocole de messagerie E2EE réimplémenté de zéro : X3DH + Double Ratchet, relais zero-knowledge.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[Portfolio](https://github.com/Houssam2510/Portfolio)** &nbsp;`TypeScript`
-
-Le code de [houssam-nadir.me](https://houssam-nadir.me). Next.js 16, tokens `oklch()`, fond en canvas, zéro framework CSS.
-
-</td>
-<td valign="top">
-
-**[htmlToMp4](https://github.com/Houssam2510/htmlToMp4)** &nbsp;`JavaScript`
-
-Convertit une animation HTML/CSS/JS en MP4 vertical 1080×1920 via Puppeteer, sans déformation.
-
-</td>
-</tr>
-</table>
+<picture><source media="(max-width: 600px)" srcset="assets/tools-fr-m.svg"><img src="assets/tools-fr.svg" alt="Outils : TypeScript, Next.js, React, SvelteKit, Node.js, tRPC, Python, Expo, PostgreSQL, Prisma, Docker, GitHub Actions, Vercel, MongoDB, Terraform, analyse statique, cryptographie appliquée" width="100%"></picture>
 
 </details>
 
 <details>
-<summary><h3>&nbsp;🇬🇧&nbsp;&nbsp;English</h3></summary>
+<summary><b>English</b></summary>
 
 <br>
 
-**Computer engineering student at Polytechnique Montréal**, graduating Dec. 2027.
-I ship complete products on my own: structured-output LLM pipelines, deterministic
-scoring, race-free transactional accounting, cloud security.
+**Computer engineering student at Polytechnique Montréal.** I design and build complete products, from the first screen to production.
 
-Three principles, held across all three products:
+### Projects
 
-| | |
-|:--|:--|
-| **The model extracts, the code decides** | An LLM rephrases and classifies. Every number shown to a user comes out of a pure, reproducible function. |
-| **An untested invariant does not exist** | Product rules live at the test level: they fail CI instead of sitting in a document nobody rereads. |
-| **Runtime constraints are design constraints** | A Lambda's timeout, a provider's rate limit: architecture parameters, not accidents to absorb in production. |
+<a href="https://tatamicore.com"><picture><source media="(max-width: 600px)" srcset="assets/tatami-m.svg"><img src="assets/tatami.svg" alt="Tatami: The club teaches, Tatami handles the rest: members, attendance, payments and ranks." width="100%"></picture></a>
 
-#### In production
+**The club teaches, Tatami handles the rest: members, attendance, payments and ranks.**<br>
+Live · [tatamicore.com](https://tatamicore.com)<br>
+<sub>1,100+ tests · every club isolated twice, in the queries and in PostgreSQL</sub>
 
-All three products are live. Their source is private — the links point to the applications themselves.
+<br>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<picture><source media="(max-width: 600px)" srcset="assets/job-radar-m.svg"><img src="assets/job-radar.svg" alt="Job Radar: Sees a job minutes after it is posted, scores it and prepares the application." width="100%"></picture>
 
-**[Carriv](https://carriv.com)** &nbsp;`live`
+**Sees a job minutes after it is posted, scores it and prepares the application.**<br>
+Personal tool<br>
+<sub>5,120 validated career sites · 1.14M postings covered · 671 tests</sub>
 
-Tailors a résumé to a job posting under a zero-fabrication rule written into every prompt. The ATS score is a deterministic function, never a model output.
+<br>
 
-`~30 s` per generation · `271` tests
-`SvelteKit 2` · `MongoDB` · `Stripe`
+<a href="https://github.com/Houssam2510/rempart"><picture><source media="(max-width: 600px)" srcset="assets/rempart-m.svg"><img src="assets/rempart.svg" alt="Rempart: Links flaws across code, cloud and CI to show the path an attacker would take." width="100%"></picture></a>
 
-</td>
-<td width="33%" valign="top">
+**Links flaws across code, cloud and CI to show the path an attacker would take.**<br>
+Open source · [View the code](https://github.com/Houssam2510/rempart)<br>
+<sub>319 rules in 17 domains · 245 tests · its limits are published</sub>
 
-**[StudyLumina](https://app.studylumina.com)** &nbsp;`live`
+<br>
 
-Measures real exam readiness, chapter by chapter. Every answer is cited (document and page). No grade is ever produced by an LLM.
+<a href="https://carriv.com"><picture><source media="(max-width: 600px)" srcset="assets/carriv-m.svg"><img src="assets/carriv.svg" alt="Carriv: Tailors a résumé to a job posting in 30 seconds, without ever inventing anything." width="100%"></picture></a>
 
-`62,500` TS lines · `75` test files
-`Next.js 15` · `pgvector` · `BullMQ`
+**Tailors a résumé to a job posting in 30 seconds, without ever inventing anything.**<br>
+Live · [carriv.com](https://carriv.com)<br>
+<sub>Deterministic ATS score · 10 PDF templates · connected to Job Radar</sub>
 
-</td>
-<td width="33%" valign="top">
+<br>
 
-**[Sanade](https://sanade.app)** &nbsp;`live`
+<a href="https://sanade.app"><picture><source media="(max-width: 600px)" srcset="assets/sanade-m.svg"><img src="assets/sanade.svg" alt="Sanade: Counts the hours you can really use, and turns them into two or three goals you can hold." width="100%"></picture></a>
 
-A habit tracker that arbitrates instead of recording: two or three achievable goals a day, and the reason behind every trade-off.
+**Counts the hours you can really use, and turns them into two or three goals you can hold.**<br>
+Live · [sanade.app](https://sanade.app)<br>
+<sub>1,020 tests · web and mobile, one core</sub>
 
-`115,700` TS lines · `1,013` tests
-`Expo` · `tRPC` · `Turborepo`
+<br>
 
-</td>
-</tr>
-</table>
+### Other projects
 
-#### Public code
+- **[Ratchet](https://github.com/Houssam2510/e2ee-messenger-protocol)**: Signal's protocol, reimplemented (X3DH and Double Ratchet). Even a compromised server reads nothing.
+- **[CSPM-Lite](https://github.com/Houssam2510/cspm-lite)**: checks an AWS account against CIS rules and blocks the deployment on a critical flaw.
+- **[triage](https://github.com/Houssam2510/triage)**: ranks vulnerabilities by real risk, using CISA KEV, EPSS and NVD.
+- **[reelkit](https://github.com/Houssam2510/reelkit)**: product films with Remotion, edited from the recorded script.
+- **[htmlToMp4](https://github.com/Houssam2510/htmlToMp4)**: turns an HTML animation into a vertical video.
+- **StudyLumina**: tells students whether they are ready for their exam, chapter by chapter. Not deployed for now.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### How I work
 
-**[triage](https://github.com/Houssam2510/triage)** &nbsp;`Python` `MIT`
+**AI where it helps, code where it has to be right.** An LLM reads and rephrases very well. A score, a credit or a balance comes out of a tested function.
 
-Risk-based vulnerability triage: correlates Trivy findings with CISA KEV, FIRST EPSS and NVD to rank what to fix first.
+**An untested invariant does not exist.** A product rule that does not fail CI is only a wish.
 
-</td>
-<td width="50%" valign="top">
+**Publish the bad numbers too.** A tool whose limits are known beats a tool whose scores are advertised.
 
-**[e2ee-messenger-protocol](https://github.com/Houssam2510/e2ee-messenger-protocol)** &nbsp;`TypeScript` `MIT`
+### Tools
 
-An E2EE messenger protocol built from scratch: X3DH + Double Ratchet over a zero-knowledge relay.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[Portfolio](https://github.com/Houssam2510/Portfolio)** &nbsp;`TypeScript`
-
-Source of [houssam-nadir.me](https://houssam-nadir.me). Next.js 16, `oklch()` tokens, canvas background, no CSS framework.
-
-</td>
-<td valign="top">
-
-**[htmlToMp4](https://github.com/Houssam2510/htmlToMp4)** &nbsp;`JavaScript`
-
-Turns an HTML/CSS/JS animation into a vertical 1080×1920 MP4 through Puppeteer, without distortion.
-
-</td>
-</tr>
-</table>
+<picture><source media="(max-width: 600px)" srcset="assets/tools-en-m.svg"><img src="assets/tools-en.svg" alt="Tools: TypeScript, Next.js, React, SvelteKit, Node.js, tRPC, Python, Expo, PostgreSQL, Prisma, Docker, GitHub Actions, Vercel, MongoDB, Terraform, static analysis, applied cryptography" width="100%"></picture>
 
 </details>
-
----
-
-### &nbsp;Stack
-
-<table>
-<tr><td width="150"><b>Langages</b></td><td>
-<img src="https://skillicons.dev/icons?i=ts,js,python,kotlin,java,bash&theme=dark" height="42" alt="TypeScript, JavaScript, Python, Kotlin, Java, Bash">
-</td></tr>
-<tr><td><b>Frameworks</b></td><td>
-<img src="https://skillicons.dev/icons?i=nextjs,react,svelte,nodejs,tailwind&theme=dark" height="42" alt="Next.js, React, Svelte, Node.js, Tailwind">
-<img src="https://img.shields.io/badge/Expo-191510?style=flat&logo=expo&logoColor=F7F5F2" height="30" alt="Expo">
-<img src="https://img.shields.io/badge/tRPC-191510?style=flat&logo=trpc&logoColor=FFB225" height="30" alt="tRPC">
-</td></tr>
-<tr><td><b>Données</b></td><td>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,supabase&theme=dark" height="42" alt="PostgreSQL, MongoDB, Redis, Prisma, Supabase">
-<img src="https://img.shields.io/badge/pgvector-191510?style=flat&logo=postgresql&logoColor=FFB225" height="30" alt="pgvector">
-</td></tr>
-<tr><td><b>Cloud &amp; outils</b></td><td>
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,vercel,sentry,git&theme=dark" height="42" alt="AWS, Docker, Terraform, Vercel, Sentry, Git">
-</td></tr>
-<tr><td><b>Sécurité</b></td><td>
-<img src="https://img.shields.io/badge/X3DH_+_Double_Ratchet-191510?style=flat&logoColor=FFB225" height="30" alt="X3DH + Double Ratchet">
-<img src="https://img.shields.io/badge/CIS_Benchmarks-191510?style=flat&logoColor=FFB225" height="30" alt="CIS Benchmarks">
-<img src="https://img.shields.io/badge/CISA_KEV_·_EPSS_·_NVD-191510?style=flat&logoColor=FFB225" height="30" alt="CISA KEV, EPSS, NVD">
-<img src="https://img.shields.io/badge/WebCrypto-191510?style=flat&logoColor=FFB225" height="30" alt="WebCrypto">
-</td></tr>
-</table>
-
----
-
-<div align="center">
 
 <!--
   STATS GITHUB - a reactiver une fois le compteur de contributions corrige.
@@ -250,15 +158,13 @@ Turns an HTML/CSS/JS animation into a vertical 1080×1920 MP4 through Puppeteer,
        est bien un email VERIFIE du compte, sinon les commits ne comptent pas
   Puis supprimer ces deux lignes de commentaire.
 
-<img src="https://ghchart.rshah.org/FFB225/Houssam2510" alt="Contributions de Houssam2510" width="88%">
+<img src="https://ghchart.rshah.org/1F5A40/Houssam2510" alt="Contributions de Houssam2510" width="88%">
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Houssam2510&theme=dark&background=0F0C08&border=3A342C&stroke=3A342C&ring=FFB225&fire=FFB225&currStreakLabel=FFB225&sideLabels=B1ADA9&dates=8C877F&sideNums=F7F5F2&currStreakNum=F7F5F2" alt="Streak">
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Houssam2510&theme=dark&background=111113&border=3A342C&stroke=3A342C&ring=1F5A40&fire=1F5A40&currStreakLabel=1F5A40&sideLabels=B1ADA9&dates=8C877F&sideNums=F7F5F2&currStreakNum=F7F5F2" alt="Streak">
 
 <br><br>
 -->
 
-<img src="https://komarev.com/ghpvc/?username=Houssam2510&color=FFB225&style=flat-square&label=VISITES" alt="Compteur de visites">
-
-</div>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Houssam2510&color=1F5A40&style=flat-square&label=VISITES" alt="Compteur de visites"></p>
