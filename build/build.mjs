@@ -72,7 +72,7 @@ function hero(narrow) {
   const fs1 = narrow ? 25 : 31, lh = narrow ? 32 : 39, y0 = narrow ? 118 : 158;
   const say = projects.map((p, k) => `<g class="say p${k}" fill="${p.ink}"><text class="d" font-size="${fs1}" x="${x}">`
     + [`construit ${p.name},`, ...p.fr].map((l, i) => `<tspan x="${x}" y="${y0 + i * lh}">${esc(l)}</tspan>`).join("")
-    + `</text><text class="b" font-size="${narrow ? 15 : 16}" x="${x}" y="${y0 + 2 * lh + 32}" opacity=".86">builds ${p.name}, ${esc(p.en)}</text></g>`).join("");
+    + `</text><text class="b" font-size="${narrow ? 13.5 : 16}" x="${x}" y="${y0 + 2 * lh + 32}" opacity=".86">builds ${p.name}, ${esc(p.en)}</text></g>`).join("");
   const shots = projects.map((p, k) => `<image class="come p${k}" href="${img(p.id + "-tilt.webp")}" ${narrow ? 'x="14" y="222" width="372" height="263"' : 'x="426" y="38" width="462" height="327"'}/>`).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="Houssam Nadir construit Tatami, Job Radar, Rempart, Carriv et Sanade."><style>${base}${n.css}${colours}${cycle}${still}</style>`
     + `<clipPath id="c"><rect width="${w}" height="${h}" rx="16"/></clipPath><g clip-path="url(#c)"><rect class="band" width="${w}" height="${h}"/>${shots}`
